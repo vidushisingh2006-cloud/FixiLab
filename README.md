@@ -186,3 +186,7 @@ This project is for demonstration purposes. FixiLab supports documentation revie
 ## Disclaimer
 
 Automated checks cover calculation verification, ALCOA+ data-integrity signals, cross-section consistency and documentation completeness for supported worksheet formats. They do not interpret every laboratory formula, verify scientific correctness, or independently certify regulatory compliance. A qualified reviewer must verify the full worksheet and applicable requirements.
+
+## Contributors
+- [Vidushi Singh](https://github.com/vidushisingh2006-cloud)
+- [Shriyanshu Kumar Chaudhary](https://github.com/shriyanshukumar)
